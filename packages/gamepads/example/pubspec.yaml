@@ -12,6 +12,7 @@ dependencies:
   flutter:
     sdk: flutter
   gamepads: ^0.1.12
+  material_ui: ^1.0.0
   share_plus: ^10.0.0
   web: ^1.1.1
 
